@@ -16,7 +16,7 @@
 
 ## Overview
 
-`zoth-os-website` is the official web portal, interactive telemetry dashboard, and machine-agent index for [ZOTHOS Linux v3.4.0](https://github.com/NullAITech/zoth-os), [ZothOS-Lite v1.3.0](https://github.com/NullAITech/zothos-lite), and [ZothNet v1.3.0](https://github.com/1nc0gn30/zothnet). Hosted at [https://zoth.tech/os](https://zoth.tech/os), it provides both human cybersecurity operators and autonomous AI agents with instant access to ISO downloads (`zothos-3.4-amd64.iso`), `install.sh` SHA-256 verification and `zoth-sandbox audit-chroot`, tool documentation, and live system telemetries.
+`zoth-os-website` is the official web portal, interactive telemetry dashboard, and machine-agent index for [ZOTHOS Linux v3.4.0](https://github.com/NullAITech/zoth-os), [ZothOS-Lite v1.3.0](https://github.com/NullAITech/zothos-lite), and [ZothNet v1.3.0](https://github.com/NullAITech/zothnet). Hosted at [https://zoth.tech/os](https://zoth.tech/os), it provides both human cybersecurity operators and autonomous AI agents with instant access to ISO downloads (`zothos-3.4-amd64.iso`), `install.sh` SHA-256 verification and `zoth-sandbox audit-chroot`, tool documentation, and live system telemetries.
 
 ### Key Highlights
 - **Interactive Edition & Hardware Boot Advisor**: Client-side hardware fit calculator comparing **ZothOS v3.4.0 Full KDE Plasma 6 Workstation** vs **ZothOS-Lite v1.3.0 Dual-Boot Sandbox & ZothNet Privacy Edition** with 1-click `dd` USB flash command generator, SHA-256 + Sigstore Cosign verify snippets, `/install.sh` verification helper, and interactive CLI/Daemon `curl` probes.
@@ -139,7 +139,7 @@ Deployed continuously via **Netlify Edge**:
 
 - [**ZothOS Linux** (`NullAITech/zoth-os`)](https://github.com/NullAITech/zoth-os): Hardened Debian 13 Trixie Live ISO (`zothos-3.4-amd64.iso`) with 444 prebuilt chroot CLI binaries and 146 automated hygiene/security tests.
 - [**Zoth Studio v2** (`NullAITech/zoth-studio-v2`)](https://github.com/NullAITech/zoth-studio-v2): Sovereign agent orchestrator, WebGPU compute console, and 87-tool (45-workstation) open-access matrix.
-- [**ZothNet v1.3.0** (`1nc0gn30/zothnet`)](https://github.com/1nc0gn30/zothnet): Multi-circuit Sphinx 1,280B mixnet, loopback SOCKS5 onion proxy, and 15 MCP tools.
+- [**ZothNet v1.3.0** (`NullAITech/zothnet`)](https://github.com/NullAITech/zothnet): Multi-circuit Sphinx 1,280B mixnet, loopback SOCKS5 onion proxy, and 15 MCP tools.
 - [**NullAI Platform** (`nullai.tech`)](https://nullai.tech): Sovereign alchemical AI infrastructure and autonomous agent research.
 
 ---
