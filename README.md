@@ -3,7 +3,7 @@
 > **Official web portal and machine-readable distribution hub for ZOTHOS Linux v3.4.0 & ZothOS-Lite v1.3.0**  
 > *Debian 13 (Trixie) + KDE Plasma 6 Wayland Sovereign AI Workstation (`zothos-3.4-amd64.iso` — 87 open-access tools: 43 in-browser/WebGPU + 44 CLI/daemon/hybrid across 45 workstations, 444 prebuilt chroot CLI binaries `non_exec=0`, 146 automated hygiene/security tests with 0 Gitleaks findings, `zoth-vps v2.6`, `zoth-disk-guard`, `zoth-sandbox`, `zothnet-tor-mode`, `zoth-test-fleet`/`zoth-test-heal`, `zoth-autobot v3.3.0`, `hermes-webchat v2.3.0`) paired with ZothOS-Lite v1.3.0 Dual-Boot Sandbox & ZothNet v1.3.0 Privacy Edition (volatile RAM Ed25519/X25519 `.zoth` identity rotation, 3/5-hop Sphinx + chaff toggle, `zoth-lite-net`, 56 curated models across 8 providers).*
 
-[![Live Production Site](https://img.shields.io/badge/Live-zothos.nullai.tech-gold?style=flat-square&logo=googlechrome)](https://zothos.nullai.tech)
+[![Live Production Site](https://img.shields.io/badge/Live-zoth.tech/os-gold?style=flat-square&logo=googlechrome)](https://zoth.tech/os)
 [![Netlify Deploy](https://img.shields.io/badge/Deploy-Netlify%20Production-00C7B7?style=flat-square&logo=netlify)](https://app.netlify.com)
 [![Vite 5](https://img.shields.io/badge/Build-Vite%205-purple?style=flat-square)](https://vitejs.dev)
 [![React 19](https://img.shields.io/badge/Framework-React%2019-blue?style=flat-square)](https://react.dev)
@@ -16,7 +16,7 @@
 
 ## Overview
 
-`zoth-os-website` is the official web portal, interactive telemetry dashboard, and machine-agent index for [ZOTHOS Linux v3.4.0](https://github.com/NullAITech/zoth-os), [ZothOS-Lite v1.3.0](https://github.com/NullAITech/zothos-lite), and [ZothNet v1.3.0](https://github.com/1nc0gn30/zothnet). Hosted at [https://zothos.nullai.tech](https://zothos.nullai.tech), it provides both human cybersecurity operators and autonomous AI agents with instant access to ISO downloads (`zothos-3.4-amd64.iso`), `install.sh` SHA-256 verification and `zoth-sandbox audit-chroot`, tool documentation, and live system telemetries.
+`zoth-os-website` is the official web portal, interactive telemetry dashboard, and machine-agent index for [ZOTHOS Linux v3.4.0](https://github.com/NullAITech/zoth-os), [ZothOS-Lite v1.3.0](https://github.com/NullAITech/zothos-lite), and [ZothNet v1.3.0](https://github.com/1nc0gn30/zothnet). Hosted at [https://zoth.tech/os](https://zoth.tech/os), it provides both human cybersecurity operators and autonomous AI agents with instant access to ISO downloads (`zothos-3.4-amd64.iso`), `install.sh` SHA-256 verification and `zoth-sandbox audit-chroot`, tool documentation, and live system telemetries.
 
 ### Key Highlights
 - **Interactive Edition & Hardware Boot Advisor**: Client-side hardware fit calculator comparing **ZothOS v3.4.0 Full KDE Plasma 6 Workstation** vs **ZothOS-Lite v1.3.0 Dual-Boot Sandbox & ZothNet Privacy Edition** with 1-click `dd` USB flash command generator, SHA-256 + Sigstore Cosign verify snippets, `/install.sh` verification helper, and interactive CLI/Daemon `curl` probes.
@@ -71,16 +71,16 @@
 
 ### 2. AEO & Machine-Agent Discovery Endpoints
 Built to satisfy strict frontier crawler requirements with zero crawl delay:
-- [`/llms.txt`](https://zothos.nullai.tech/llms.txt): Plaintext LLM summary with key operational parameters and download links.
-- [`/llms-full.txt`](https://zothos.nullai.tech/llms-full.txt): Comprehensive multi-page corpus covering security rings, ISO specifications, and daemon ports.
-- [`/api/index.json`](https://zothos.nullai.tech/api/index.json): Programmatic metadata index for autonomous agents.
-- [`/install.sh`](https://zothos.nullai.tech/install.sh): Plaintext bash helper to verify `zothos-3.4-amd64.iso` SHA-256 or clone `NullAITech/zoth-os` & run `zoth-sandbox audit-chroot`.
-- [`/api/tools.json`](https://zothos.nullai.tech/api/tools.json): JSON machine catalog of all 87 open-access tools (43 in-browser/WebGPU + 44 CLI/daemon/hybrid, 45 workstations).
-- [`/api/faq.json`](https://zothos.nullai.tech/api/faq.json): Structured FAQ knowledge base for automated citation.
-- [`/api/graph.json`](https://zothos.nullai.tech/api/graph.json): Linked Data Schema.org `@graph` representation.
+- [`/llms.txt`](https://zoth.tech/os/llms.txt): Plaintext LLM summary with key operational parameters and download links.
+- [`/llms-full.txt`](https://zoth.tech/os/llms-full.txt): Comprehensive multi-page corpus covering security rings, ISO specifications, and daemon ports.
+- [`/api/index.json`](https://zoth.tech/os/api/index.json): Programmatic metadata index for autonomous agents.
+- [`/install.sh`](https://zoth.tech/os/install.sh): Plaintext bash helper to verify `zothos-3.4-amd64.iso` SHA-256 or clone `NullAITech/zoth-os` & run `zoth-sandbox audit-chroot`.
+- [`/api/tools.json`](https://zoth.tech/os/api/tools.json): JSON machine catalog of all 87 open-access tools (43 in-browser/WebGPU + 44 CLI/daemon/hybrid, 45 workstations).
+- [`/api/faq.json`](https://zoth.tech/os/api/faq.json): Structured FAQ knowledge base for automated citation.
+- [`/api/graph.json`](https://zoth.tech/os/api/graph.json): Linked Data Schema.org `@graph` representation.
 
 ### 3. 100% Open-Access & "Buy Us a Coffee" Support
-- **100% Free & Unlocked**: Every interactive tool, custom ISO builder, and systemd unit exporter on `zothos.nullai.tech` is 100% free and open-access by default with zero paywalls.
+- **100% Free & Unlocked**: Every interactive tool, custom ISO builder, and systemd unit exporter on `zoth.tech/os` is 100% free and open-access by default with zero paywalls.
 - **☕ Buy Us a Coffee (Stripe)**: [`https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X`](https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X)
 - **Solana Wallet Tip Address**: `GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK` (`solana:GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK`)
 
@@ -95,7 +95,7 @@ Built to satisfy strict frontier crawler requirements with zero crawl delay:
 ### Quickstart
 ```bash
 # Clone the repository
-git clone https://github.com/1nc0gn30/zoth-os-website.git
+git clone https://github.com/NullAITech/zoth-os-website.git
 cd zoth-os-website
 
 # Install dependencies
@@ -161,7 +161,7 @@ flowchart LR
     end
 
     subgraph Workstation["⚡ Sovereign Workstation"]
-        WEB["https://zoth.nullai.tech<br/>REST API & /health"]
+        WEB["https://zoth.tech<br/>REST API & /health"]
     end
 
     subgraph Studio["🌌 Zoth Studio v2 & ZothOS-Lite"]
@@ -188,8 +188,8 @@ flowchart LR
 
 | Surface | Endpoint / Binary | Capabilities |
 | :--- | :--- | :--- |
-| **Standalone Workstation** | `https://zoth.nullai.tech` | 100% Free & Open-Access Web Deck, live `/health` & REST telemetry |
-| **Zoth Studio v2 Route** | `http://127.0.0.1:3000` | Interactive God-Mode component inside Zoth Studio (`https://zoth.nullai.tech`) |
+| **Standalone Workstation** | `https://zoth.tech` | 100% Free & Open-Access Web Deck, live `/health` & REST telemetry |
+| **Zoth Studio v2 Route** | `http://127.0.0.1:3000` | Interactive God-Mode component inside Zoth Studio (`https://zoth.tech`) |
 | **ZothOS v3.4 CLI & TUI** | `zoth-os-website` / `zoth-os-website-tui` | Global binary in `/usr/local/bin/` with Unicode `U+2800` Braille TUI & `--json` output |
 | **ZothOS-Lite Web Desktop** | `http://127.0.0.1:8145` | Browser-native KDE-style window manager & terminal launcher |
 | **Zoth Obsidian Tracker** | `http://127.0.0.1:8151` | Interactive Obsidian Second Brain vault explorer (`~/Documents/Obsidian Vault/00 Home.md`) |
