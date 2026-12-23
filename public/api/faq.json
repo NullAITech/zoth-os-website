@@ -1,7 +1,7 @@
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
-  "url": "https://zothos.nullai.tech/api/faq.json",
+  "url": "https://zoth.tech/os/api/faq.json",
   "publisher": {
     "@id": "https://nullai.tech/#org"
   },
@@ -19,7 +19,7 @@
       "name": "What is Zoth Studio?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Zoth Studio (https://zoth.nullai.tech) is a local-first AI studio with 87 open-access tools (43 in-browser/WebGPU + 44 CLI/daemon/hybrid) organized across 45 interactive workstations."
+        "text": "Zoth Studio (https://zoth.tech) is a local-first AI studio with 87 open-access tools (43 in-browser/WebGPU + 44 CLI/daemon/hybrid) organized across 45 interactive workstations."
       }
     },
     {
@@ -27,7 +27,7 @@
       "name": "What is ZothOS v3.4.0?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "ZothOS v3.4.0 (zothos-3.4-amd64.iso, https://zothos.nullai.tech) is a Debian 13 (Trixie) + KDE Plasma 6 Wayland Linux distribution shipping 87 open-access tools, 444 prebuilt chroot CLI binaries (non_exec=0), 146 automated hygiene/security tests (Gitleaks 0 leaks), zoth-vps v2.6, zoth-disk-guard, zoth-sandbox, zothnet-tor-mode, zoth-test-fleet/zoth-test-heal, zoth-autobot v3.3.0, and hermes-webchat v2.3.0."
+        "text": "ZothOS v3.4.0 (zothos-3.4-amd64.iso, https://zoth.tech/os) is a Debian 13 (Trixie) + KDE Plasma 6 Wayland Linux distribution shipping 87 open-access tools, 444 prebuilt chroot CLI binaries (non_exec=0), 146 automated hygiene/security tests (Gitleaks 0 leaks), zoth-vps v2.6, zoth-disk-guard, zoth-sandbox, zothnet-tor-mode, zoth-test-fleet/zoth-test-heal, zoth-autobot v3.3.0, and hermes-webchat v2.3.0."
       }
     },
     {
@@ -35,7 +35,7 @@
       "name": "What is ZothOS-Lite v1.3.0?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "ZothOS-Lite v1.3.0 (https://zothos-lite.nullai.tech) is the Dual-Boot Sandbox & ZothNet Privacy Edition booting 100% into volatile RAM with Ed25519/X25519 .zoth identity rotation, 3/5-hop Sphinx + chaff toggle, zoth-lite-net, and 56 curated models across 8 providers."
+        "text": "ZothOS-Lite v1.3.0 (https://zoth.tech/lite) is the Dual-Boot Sandbox & ZothNet Privacy Edition booting 100% into volatile RAM with Ed25519/X25519 .zoth identity rotation, 3/5-hop Sphinx + chaff toggle, zoth-lite-net, and 56 curated models across 8 providers."
       }
     },
     {

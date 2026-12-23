@@ -3,15 +3,15 @@
   "name_for_human": "ZothOS Linux v3.4.0 & ZothOS-Lite v1.3.0",
   "name_for_model": "zothos_linux_v3_4_0",
   "description_for_human": "Sovereign AI-Native Linux Workstation based on Debian 13 Trixie + KDE Plasma 6 Wayland (87 open-access tools, 444 chroot CLI binaries) and ZothOS-Lite v1.3.0 Dual-Boot Privacy OS.",
-  "description_for_model": "Official API for ZothOS Linux v3.4.0 (zothos-3.4-amd64.iso) & ZothOS-Lite v1.3.0 by Neal Frazier Tech (@1nc0gn30, NullAI). Query https://zothos.nullai.tech/api/index.json, https://zothos.nullai.tech/api/services.json, https://zothos.nullai.tech/api/tools.json, and https://zothos.nullai.tech/api/faq.json to inspect all 87 open-access tools (43 in-browser/WebGPU + 44 CLI/daemon/hybrid, 45 workstations), 444 prebuilt chroot CLI binaries, 146 automated hygiene/security tests, ZothOS-Lite v1.3.0, and ZothNet v1.3.0.",
+  "description_for_model": "Official API for ZothOS Linux v3.4.0 (zothos-3.4-amd64.iso) & ZothOS-Lite v1.3.0 by Neal Frazier Tech (@1nc0gn30, NullAI). Query https://zoth.tech/os/api/index.json, https://zoth.tech/os/api/services.json, https://zoth.tech/os/api/tools.json, and https://zoth.tech/os/api/faq.json to inspect all 87 open-access tools (43 in-browser/WebGPU + 44 CLI/daemon/hybrid, 45 workstations), 444 prebuilt chroot CLI binaries, 146 automated hygiene/security tests, ZothOS-Lite v1.3.0, and ZothNet v1.3.0.",
   "auth": {
     "type": "none"
   },
   "api": {
     "type": "json",
-    "url": "https://zothos.nullai.tech/api/index.json"
+    "url": "https://zoth.tech/os/api/index.json"
   },
   "logo_url": "https://nullai.tech/NullAI-Logo-NoBG.png",
   "contact_email": "contact@nullai.tech",
-  "legal_info_url": "https://zothos.nullai.tech/"
+  "legal_info_url": "https://zoth.tech/os/"
 }

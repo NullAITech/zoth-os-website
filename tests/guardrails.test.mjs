@@ -5,7 +5,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const CANONICAL_ORIGIN = 'https://zothos.nullai.tech';
+const CANONICAL_ORIGIN = 'https://zoth.tech/os';
 
 function readRepoFile(relPath) {
   const fullPath = path.join(ROOT, relPath);
@@ -64,7 +64,7 @@ test('robots.txt allows all frontier crawlers with Crawl-delay: 0 and Sitemap', 
   assert.match(robots, /^Crawl-delay:\s*0\s*$/im, 'robots.txt must set Crawl-delay: 0');
   assert.match(
     robots,
-    new RegExp(`^Sitemap:\\s*${CANONICAL_ORIGIN.replace(/\./g, '\\.')}/sitemap\\.xml\\s*$`, 'im'),
+    /^Sitemap:\s*https:\/\/zoth\.tech\/sitemap\.xml\s*$/im,
     'robots.txt must declare canonical Sitemap URL'
   );
 });

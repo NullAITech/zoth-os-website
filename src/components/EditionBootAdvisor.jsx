@@ -205,7 +205,7 @@ const INSPECTOR_TARGETS = [
     cliCmd: 'zothnet --socks5 127.0.0.1:9050 --hops 3 --chaff on',
     sampleJson: `{
   "network": "zothnet-v1.3.0",
-  "portal": "https://zothnet.nullai.tech",
+  "portal": "https://zoth.tech/net",
   "circuitHops": "3-hop / 5-hop multi-circuit",
   "packetFormat": "Sphinx-1280B Constant-MTU",
   "socks5Proxy": "127.0.0.1:9050",
@@ -262,8 +262,8 @@ export default function EditionBootAdvisor({ compact = false }) {
     recommendation.winner === 'v34' ? 'ZOTHOS_3_4_SOVEREIGN' : 'ZOTHOS_LITE_1_3_PRIVACY';
   const activeReleaseUrl =
     recommendation.winner === 'v34'
-      ? 'https://github.com/1nc0gn30/zoth-os/releases/latest'
-      : 'https://github.com/1nc0gn30/zothos-lite/releases/latest';
+      ? 'https://github.com/NullAITech/zoth-os/releases/latest'
+      : 'https://github.com/NullAITech/zothos-lite/releases/latest';
 
   const commandSnippets = useMemo(() => {
     const isLite = recommendation.winner === 'lite';
@@ -584,7 +584,7 @@ export default function EditionBootAdvisor({ compact = false }) {
               <Button
                 size="small"
                 variant="outlined"
-                href="https://github.com/1nc0gn30/zoth-os"
+                href="https://github.com/NullAITech/zoth-os"
                 target="_blank"
                 rel="noopener noreferrer"
                 endIcon={<OpenInNewIcon sx={{ fontSize: 14 }} />}
@@ -675,14 +675,14 @@ export default function EditionBootAdvisor({ compact = false }) {
               <Button
                 size="small"
                 variant="outlined"
-                href="https://zothos-lite.nullai.tech"
+                href="https://zoth.tech/lite"
                 target="_blank"
                 rel="noopener noreferrer"
                 endIcon={<OpenInNewIcon sx={{ fontSize: 14 }} />}
                 onClick={(e) => e.stopPropagation()}
                 sx={{ fontFamily: mono, fontWeight: 800, fontSize: '0.72rem', color: textPrimary, borderColor: isDark ? '#F7F7F4' : '#0A0D14' }}
               >
-                zothos-lite.nullai.tech
+                zoth.tech/lite
               </Button>
             </Box>
           </Box>

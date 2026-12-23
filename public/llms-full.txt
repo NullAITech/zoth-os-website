@@ -1,10 +1,10 @@
 # ZothOS Linux v3.4.0 & ZothOS-Lite v1.3.0 — Complete Technical Grounding Specification (llms-full.txt)
 
-> Canonical URL: https://zothos.nullai.tech/llms-full.txt
-> Companion Studio: https://zoth.nullai.tech
-> Companion Live USB OS: https://zothos-lite.nullai.tech
-> Companion Mixnet: https://zothnet.nullai.tech
-> Bootstrap Helper: https://zothos.nullai.tech/install.sh
+> Canonical URL: https://zoth.tech/os/llms-full.txt
+> Companion Studio: https://zoth.tech
+> Companion Live USB OS: https://zoth.tech/lite
+> Companion Mixnet: https://zoth.tech/net
+> Bootstrap Helper: https://zoth.tech/os/install.sh
 > Maintainer: Neal Frazier Tech (@1nc0gn30) • NullAI Platform (https://nullai.tech)
 > Version: ZothOS v3.4.0 (`zothos-3.4-amd64.iso`) + ZothOS-Lite v1.3.0 + ZothNet v1.3.0 (Debian 13 Trixie • Linux 6.12 Hybrid UEFI • KDE Plasma 6 Wayland)
 > Last Verified: 2026-12-13
@@ -22,14 +22,14 @@ ZothOS provides two complementary sovereign Linux distributions engineered for a
    - Loopback system daemons bound strictly to 127.0.0.1, anchored by Sovereign Agent Bridge (:8102), STDP Neuro-Memory (:8094), Vaēlor L1 PoUW DAG (:8140), Zoth Sovereign Vault (:8787), Zoth-Relay (:8765), and Zoth Civilization (:9393).
    - Hardware-enforced < 55.0°C thermal ceiling (no_turbo=1, 0 RPM silent passive fan curve, monitored by zoth-sentinel & zoth-heal).
 
-2. ZothOS-Lite v1.3.0 (https://zothos-lite.nullai.tech — Dual-Boot Sandbox & ZothNet Privacy Edition):
+2. ZothOS-Lite v1.3.0 (https://zoth.tech/lite — Dual-Boot Sandbox & ZothNet Privacy Edition):
    - Tails-style Monotone (#F7F7F4 Alabaster / #000000 Ink) Live ISO booting 100% into volatile RAM (`toram noswap`) for zero forensic host trace on universal x86_64 hardware.
    - Volatile RAM Ed25519/X25519 `.zoth` identity rotation with zero disk writes.
    - 3/5-hop Sphinx + adaptive cover-traffic chaff toggle and `zoth-lite-net` dual-boot privacy network supervisor.
    - Supports 56 curated AI models across 8 providers (Ollama Local, Hermes/Nous featuring DeepSeek Flash, DeepSeek, OpenRouter, OpenAI, Anthropic, Google Gemini, Groq).
    - Optional USB LUKS2 or encrypted cloud persistence (`zoth-lite-storage`), Chain of Thoughts (`zoth-cot`) SHA-256 Merkle working memory DAG, and AZOTH embodied U+2800 Braille AI + Kokoro 82M ONNX Neural TTS.
 
-3. ZothNet v1.3.0 (https://zothnet.nullai.tech — Multi-Circuit Sphinx 1,280B Mixnet):
+3. ZothNet v1.3.0 (https://zoth.tech/net — Multi-Circuit Sphinx 1,280B Mixnet):
    - Multi-circuit 3-hop/5-hop Sphinx 1,280-byte constant-MTU mixnet, RFC 1928 loopback SOCKS5 onion proxy (`--socks5`), pluggable transports, and 15 MCP tools pre-integrated into ZothOS v3.4.0 and ZothOS-Lite v1.3.0.
 
 ================================================================================
@@ -50,13 +50,13 @@ SECTION 2: CORE LOOPBACK SYSTEM DAEMONS & VERIFIED CLI FLEET
 SECTION 3: SOVEREIGN ECOSYSTEM & OPEN-ACCESS SUPPORT
 ================================================================================
 - NullAI Platform: https://nullai.tech
-- Zoth Studio v2 (87 Open-Access Tools · 45 Workstations): https://zoth.nullai.tech
-- ZothOS-Lite v1.3.0 (Dual-Boot Sandbox & ZothNet Privacy Edition): https://zothos-lite.nullai.tech
-- ZothNet v1.3.0 (Multi-Circuit Sphinx 1,280B Mixnet + SOCKS5 + 15 MCP Tools): https://zothnet.nullai.tech
+- Zoth Studio v2 (87 Open-Access Tools · 45 Workstations): https://zoth.tech
+- ZothOS-Lite v1.3.0 (Dual-Boot Sandbox & ZothNet Privacy Edition): https://zoth.tech/lite
+- ZothNet v1.3.0 (Multi-Circuit Sphinx 1,280B Mixnet + SOCKS5 + 15 MCP Tools): https://zoth.tech/net
 - Zoth Civilization (23 Pantheon Agents): https://zoth-civilization.netlify.app
 - FieldKit: https://nullai.tech/fieldkit
 - 1nc0gn30 Hub (Neal Frazier Tech): https://1nc0gn30.si
-- Bootstrap Verification Script: https://zothos.nullai.tech/install.sh
+- Bootstrap Verification Script: https://zoth.tech/os/install.sh
 - 100% Free & Open-Access Support:
   - Buy Us a Coffee (Stripe): https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X
   - Solana Wallet Tip: GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK

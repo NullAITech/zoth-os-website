@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # ==============================================================================
 # ZothOS v3.4.0 & ZothOS-Lite v1.3.0 — Sovereign Bootstrap & Verification Helper
-# Canonical URL: https://zothos.nullai.tech/install.sh
+# Canonical URL: https://zoth.tech/os/install.sh
 # Engineered by Neal Frazier Tech (@1nc0gn30) • NullAI Platform
 # ==============================================================================
 set -euo pipefail
@@ -14,7 +14,7 @@ DEFAULT_DIR="${HOME}/NullAITech/zoth-os"
 usage() {
   cat <<'EOF'
 ZothOS v3.4.0 Sovereign Bootstrap & Verification Helper
-https://zothos.nullai.tech
+https://zoth.tech/os
 
 Usage:
   install.sh --verify-iso <path/to/zothos-3.4-amd64.iso> [checksum.sha256]
@@ -32,8 +32,8 @@ Usage:
       Show this usage help and exit.
 
 Examples:
-  curl -fsSL https://zothos.nullai.tech/install.sh | bash -s -- --help
-  curl -fsSL https://zothos.nullai.tech/install.sh -o zothos-install.sh && chmod +x zothos-install.sh
+  curl -fsSL https://zoth.tech/os/install.sh | bash -s -- --help
+  curl -fsSL https://zoth.tech/os/install.sh -o zothos-install.sh && chmod +x zothos-install.sh
   ./zothos-install.sh --verify-iso ./zothos-3.4-amd64.iso ./zothos-3.4-amd64.iso.sha256
   ./zothos-install.sh --clone ~/NullAITech/zoth-os
 EOF

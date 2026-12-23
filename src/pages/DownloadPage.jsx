@@ -194,7 +194,7 @@ sha256sum live-image-amd64.hybrid.iso > zothos-3.4-amd64.iso.sha256`;
         </HeroItem>
         <HeroItem>
           <Typography color="text.secondary" sx={{ maxWidth: '66ch', mb: 5 }}>
-            100% Free &amp; Open-Access: Flash the signed ZothOS v3.4.0 (<code>zothos-3.4-amd64.iso</code>) KDE Plasma 6 Wayland Workstation ISO, verify via <code>https://zothos.nullai.tech/install.sh</code>, boot ZothOS-Lite v1.3.0 Dual-Boot Privacy Live USB, or synthesize a custom Debian 13 <code>live-build</code> script below.
+            100% Free &amp; Open-Access: Flash the signed ZothOS v3.4.0 (<code>zothos-3.4-amd64.iso</code>) KDE Plasma 6 Wayland Workstation ISO, verify via <code>https://zoth.tech/os/install.sh</code>, boot ZothOS-Lite v1.3.0 Dual-Boot Privacy Live USB, or synthesize a custom Debian 13 <code>live-build</code> script below.
           </Typography>
         </HeroItem>
       </HeroReveal>
@@ -227,13 +227,13 @@ sha256sum live-image-amd64.hybrid.iso > zothos-3.4-amd64.iso.sha256`;
             Debian 13 (Trixie) + KDE Plasma 6 Wayland Hybrid UEFI &amp; Calamares LUKS2 Installer ISO. Ships with 87 open-access tools (43 in-browser/WebGPU + 44 CLI/daemon/hybrid, 45 workstations), 444 prebuilt chroot CLI binaries (<code>non_exec=0</code>), 146 automated hygiene/security tests (0 Gitleaks leaks), <code>zoth-vps v2.6</code>, <code>zoth-disk-guard</code>, <code>zoth-sandbox</code>, <code>zothnet-tor-mode</code>, <code>zoth-test-fleet</code>/<code>zoth-test-heal</code>, <code>zoth-autobot v3.3.0</code>, and <code>hermes-webchat v2.3.0</code>.
           </Typography>
           <Box sx={{ p: 1.5, mb: 2.5, borderRadius: 2, bgcolor: '#07080D', border: '1px solid rgba(212, 175, 55, 0.35)', fontFamily: mono, fontSize: '0.73rem', fontWeight: 600, color: '#F5E6AB', overflowWrap: 'anywhere', wordBreak: 'break-word' }}>
-            $ curl -fsSL https://zothos.nullai.tech/install.sh | bash -s -- --verify-iso ./zothos-3.4-amd64.iso
+            $ curl -fsSL https://zoth.tech/os/install.sh | bash -s -- --verify-iso ./zothos-3.4-amd64.iso
           </Box>
           <Box sx={{ display: 'flex', gap: 1.2, flexWrap: 'wrap' }}>
             <Button
               variant="contained"
               color="primary"
-              href="https://github.com/1nc0gn30/zoth-os/releases"
+              href="https://github.com/NullAITech/zoth-os/releases"
               target="_blank"
               rel="noopener noreferrer"
               startIcon={<DownloadIcon />}
@@ -246,7 +246,7 @@ sha256sum live-image-amd64.hybrid.iso > zothos-3.4-amd64.iso.sha256`;
               startIcon={<ContentCopyIcon />}
               onClick={() =>
                 copyText(
-                  'curl -fsSL https://zothos.nullai.tech/install.sh | bash -s -- --verify-iso ./zothos-3.4-amd64.iso',
+                  'curl -fsSL https://zoth.tech/os/install.sh | bash -s -- --verify-iso ./zothos-3.4-amd64.iso',
                   'install.sh ISO verification command',
                 )
               }
@@ -274,7 +274,7 @@ sha256sum live-image-amd64.hybrid.iso > zothos-3.4-amd64.iso.sha256`;
           <Box sx={{ display: 'flex', gap: 1.2, flexWrap: 'wrap' }}>
             <Button
               variant="outlined"
-              href="https://github.com/1nc0gn30/zoth-os"
+              href="https://github.com/NullAITech/zoth-os"
               target="_blank"
               rel="noopener noreferrer"
               startIcon={<DownloadIcon />}
@@ -343,17 +343,17 @@ sha256sum live-image-amd64.hybrid.iso > zothos-3.4-amd64.iso.sha256`;
         <Box sx={{ display: 'flex', gap: 1.2, flexWrap: 'wrap' }}>
           <Button
             variant="contained"
-            href="https://zothos-lite.nullai.tech"
+            href="https://zoth.tech/lite"
             target="_blank"
             rel="noopener noreferrer"
             endIcon={<OpenInNewIcon />}
             sx={{ fontFamily: mono, fontWeight: 800 }}
           >
-            Open zothos-lite.nullai.tech
+            Open zoth.tech/lite
           </Button>
           <Button
             variant="outlined"
-            href="https://github.com/1nc0gn30/zothos-lite"
+            href="https://github.com/NullAITech/zothos-lite"
             target="_blank"
             rel="noopener noreferrer"
             startIcon={<DownloadIcon />}
@@ -366,7 +366,7 @@ sha256sum live-image-amd64.hybrid.iso > zothos-3.4-amd64.iso.sha256`;
             startIcon={<ContentCopyIcon />}
             onClick={() =>
               copyText(
-                'git clone https://github.com/1nc0gn30/zothos-lite.git && cd zothos-lite && sudo bash vm/build-vm-image.sh',
+                'git clone https://github.com/NullAITech/zothos-lite.git && cd zothos-lite && sudo bash vm/build-vm-image.sh',
                 'ZothOS-Lite ISO build command',
               )
             }

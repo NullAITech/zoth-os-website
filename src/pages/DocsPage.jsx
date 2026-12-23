@@ -156,8 +156,8 @@ curl -s -X POST http://127.0.0.1:8094/v1/memory/recall \\
 mcp-lens --listen 127.0.0.1:8109 --inspect-all
 
 # Verify public AX & MCP discovery manifests
-curl -s https://zothos.nullai.tech/.well-known/mcp.json | jq .mcpServers
-curl -s https://zothos.nullai.tech/.well-known/agent.json | jq .capabilities`,
+curl -s https://zoth.tech/os/.well-known/mcp.json | jq .mcpServers
+curl -s https://zoth.tech/os/.well-known/agent.json | jq .capabilities`,
     invariants: [
       'Every MCP tool call is logged to the immutable SQLite Flight Recorder (`127.0.0.1:8104`).',
       'Inline Prompt Firewall (`127.0.0.1:8098`) scans all tool outputs for indirect prompt injection before returning to the LLM.',

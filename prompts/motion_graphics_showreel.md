@@ -26,7 +26,7 @@ Scene Breakdown & Exact On-Screen Copy:
 - Scene 5 (0:11 - 0:13): Thermal & privacy lockup rises to 100/100: 0 bytes external egress, <55.0°C silent silicon, 100% free & open-access.
   Text: "ZERO CLOUD EGRESS. 100% OPEN ACCESS."
 - Scene 6 (0:13 - 0:15): Branded resolve. 3D Braille Lattice docks cleanly into the ZOTHOS emblem.
-  Text: "ZOTHOS v3.4.0 — zothos.nullai.tech"
+  Text: "ZOTHOS v3.4.0 — zoth.tech/os"
 
 Style & Animation Constraints:
 - Palette: Obsidian (#08080B) + 24K Gold (#D4AF37) + Emerald (#10B981), contrasting with ZothOS-Lite Monotone (#F7F7F4 / #000000).
@@ -41,4 +41,4 @@ Style & Animation Constraints:
 - **0:00 – 0:06 (The Problem)**: Rapid terminal cuts showing plaintext `.env` leaks, unthrottled root containers, and cloud telemetry bloat. Copy: *"Why give autonomous AI agents unbridled root—or lock them in sterile containers?"*
 - **0:06 – 0:14 (ZothOS v3.4.0 Workstation)**: Gold Aperture Seam reveals Debian 13 (Trixie) + KDE Plasma 6 Wayland, Sovereign Agent Bridge (`:8102`), STDP Neuro-Memory (`:8094`), Vaēlor L1 (`:8140`), Hermes-Zoth orchestrator, and 80 preloaded sovereign tools (56 Web/WebGPU + 24 CLI across 79 public GitHub repos).
 - **0:14 – 0:22 (ZothOS-Lite v1.2 Live USB)**: Monotone (`#F7F7F4` / `#000000`) split-screen showing `toram` RAM-only zero-trace boot on universal `x86_64` hardware, 56 curated models across 8 providers, and ZothNet 3-hop Sphinx mixnet routing.
-- **0:22 – 0:30 (Interactive Boot Advisor & Open-Access Resolve)**: Showcases the in-browser Hardware Boot Advisor generating `dd` USB flash & Sigstore Cosign verify commands. Closing lockup: *"ZothOS v3.4.0 & ZothOS-Lite v1.2 • Engineered by Neal Frazier Tech (@1nc0gn30) • NullAI Platform • https://zothos.nullai.tech"*.
+- **0:22 – 0:30 (Interactive Boot Advisor & Open-Access Resolve)**: Showcases the in-browser Hardware Boot Advisor generating `dd` USB flash & Sigstore Cosign verify commands. Closing lockup: *"ZothOS v3.4.0 & ZothOS-Lite v1.2 • Engineered by Neal Frazier Tech (@1nc0gn30) • NullAI Platform • https://zoth.tech/os"*.

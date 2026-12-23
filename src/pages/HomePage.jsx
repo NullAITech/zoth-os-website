@@ -188,7 +188,7 @@ export default function HomePage() {
                 <Button
                   variant="outlined"
                   size="large"
-                  href="https://zothos-lite.nullai.tech"
+                  href="https://zoth.tech/lite"
                   target="_blank"
                   rel="noopener noreferrer"
                   endIcon={<OpenInNewIcon />}
@@ -236,7 +236,7 @@ export default function HomePage() {
                 <Button
                   variant="outlined"
                   size="large"
-                  href="https://github.com/1nc0gn30/zoth-os"
+                  href="https://github.com/NullAITech/zoth-os"
                   target="_blank"
                   rel="noopener noreferrer"
                   startIcon={<GitHubIcon />}
@@ -304,7 +304,7 @@ export default function HomePage() {
               overflowWrap: 'anywhere',
             }}
           >
-            $ curl -fsSL https://zothos.nullai.tech/install.sh | bash -s -- --clone ~/NullAITech/zoth-os
+            $ curl -fsSL https://zoth.tech/os/install.sh | bash -s -- --clone ~/NullAITech/zoth-os
           </Typography>
         </Box>
         <Button
@@ -312,7 +312,7 @@ export default function HomePage() {
           variant="outlined"
           onClick={() =>
             copyCmd(
-              'curl -fsSL https://zothos.nullai.tech/install.sh | bash -s -- --clone ~/NullAITech/zoth-os',
+              'curl -fsSL https://zoth.tech/os/install.sh | bash -s -- --clone ~/NullAITech/zoth-os',
               'ZothOS install.sh verification & clone command',
             )
           }
@@ -642,7 +642,7 @@ export default function HomePage() {
           <Box sx={{ display: 'flex', gap: 1, flexWrap: 'wrap' }}>
             <Button
               component="a"
-              href="https://zothos-lite.nullai.tech"
+              href="https://zoth.tech/lite"
               target="_blank"
               rel="noopener noreferrer"
               size="small"
@@ -659,11 +659,11 @@ export default function HomePage() {
                 '&:hover': { bgcolor: '#D4AF37', color: '#000000' },
               }}
             >
-              zothos-lite.nullai.tech ↗
+              zoth.tech/lite ↗
             </Button>
             <Button
               component="a"
-              href="https://zothnet.nullai.tech"
+              href="https://zoth.tech/net"
               target="_blank"
               rel="noopener noreferrer"
               size="small"
@@ -816,7 +816,7 @@ $ zothnet --socks5 127.0.0.1:9050 --mcp
               </Typography>
               <Button
                 size="small"
-                href="https://github.com/1nc0gn30/zothos-lite"
+                href="https://github.com/NullAITech/zothos-lite"
                 target="_blank"
                 rel="noopener noreferrer"
                 endIcon={<GitHubIcon sx={{ fontSize: 14 }} />}
@@ -1049,10 +1049,10 @@ $ zothnet --socks5 127.0.0.1:9050 --mcp
         toolTitle="Option 1: ZothOS-Lite v1.3.0 Live USB"
         toolTag="DUAL-BOOT • 56 MODELS"
         toolDescription="Dual-Boot Sandbox & ZothNet v1.3.0 Privacy Edition: volatile RAM Ed25519/X25519 .zoth identity rotation, 3/5-hop Sphinx + chaff toggle, zoth-lite-net & 56 curated models across 8 providers."
-        toolRepo="https://github.com/1nc0gn30/zothos-lite"
-        toolCommand="git clone https://github.com/1nc0gn30/zothos-lite.git && cd zothos-lite"
-        studioRepo="https://github.com/1nc0gn30/zoth-studio-v2"
-        osRepo="https://github.com/1nc0gn30/zoth-os"
+        toolRepo="https://github.com/NullAITech/zothos-lite"
+        toolCommand="git clone https://github.com/NullAITech/zothos-lite.git && cd zothos-lite"
+        studioRepo="https://github.com/NullAITech/zoth-studio-v2"
+        osRepo="https://github.com/NullAITech/zoth-os"
       />
 
       <Snackbar

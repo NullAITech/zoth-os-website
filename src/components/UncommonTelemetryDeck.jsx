@@ -431,7 +431,7 @@ export default function UncommonTelemetryDeck({ compact = false }) {
                 value="ZOTHOS-LITE v1.3.0"
                 sub="Volatile RAM .zoth Rotation · 3/5-Hop Sphinx + Chaff · zoth-lite-net · 56 Models"
                 dark={dark}
-                href="https://zothos-lite.nullai.tech"
+                href="https://zoth.tech/lite"
               />
             </Grid>
             <Grid item xs={12} sm={6}>
@@ -458,16 +458,16 @@ export default function UncommonTelemetryDeck({ compact = false }) {
                 value="VAĒLOR L1 :8140"
                 sub="100-Agent PoUW DAG · Ed25519 + BLAKE2b · Zero Cloud Egress"
                 dark={dark}
-                href="https://zoth.nullai.tech"
+                href="https://zoth.tech"
               />
             </Grid>
             <Grid item xs={12} sm={6}>
               <SplitFlapTile
                 label="SPHINX 1,280B MIXNET"
                 value="ZOTHNET v1.3.0"
-                sub="Multi-Circuit 3/5-Hop Sphinx · SOCKS5 Proxy · 15 MCP Tools · zothnet.nullai.tech"
+                sub="Multi-Circuit 3/5-Hop Sphinx · SOCKS5 Proxy · 15 MCP Tools · zoth.tech/net"
                 dark={dark}
-                href="https://zothnet.nullai.tech"
+                href="https://zoth.tech/net"
               />
             </Grid>
           </Grid>

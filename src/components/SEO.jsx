@@ -1,8 +1,8 @@
 import { useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
 
-const SITE_URL = 'https://zothos.nullai.tech';
-const OG_IMAGE = 'https://zothos.nullai.tech/brand/zothos-x-launch-banner.jpg';
+const SITE_URL = 'https://zoth.tech/os';
+const OG_IMAGE = 'https://zoth.tech/os/brand/zothos-x-launch-banner.jpg';
 
 const ROUTE_META = {
   '/': {

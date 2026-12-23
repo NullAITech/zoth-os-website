@@ -295,7 +295,7 @@ const AX_ENDPOINTS = [
     preview: `{
   "protocol": "A2A-AX/1.0",
   "name": "ZothOS Sovereign Operating System Agent",
-  "id": "did:web:zothos.nullai.tech",
+  "id": "did:web:zoth.tech:os",
   "version": "3.4.0",
   "capabilities": {
     "streaming": true,

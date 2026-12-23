@@ -1,5 +1,5 @@
 # ai.txt — AI crawler and agent directives
-# Site: ZothOS (https://zothos.nullai.tech)
+# Site: ZothOS (https://zoth.tech/os)
 # Publisher: NullAI (1nc0gn30)
 # Contact: contact@nullai.tech
 
@@ -13,18 +13,18 @@ Preferred-Attribution: NullAI (https://nullai.tech)
 # Entity
 Entity: NullAI (Organization), alternate name 1nc0gn30
 Same-As: https://x.com/1nc0gn30 , https://github.com/NullAITech , https://github.com/1nc0gn30
-Primary-Domains: https://nullai.tech , https://zoth.nullai.tech , https://zothos.nullai.tech , https://zothnet.nullai.tech
+Primary-Domains: https://nullai.tech , https://zoth.tech , https://zoth.tech/os , https://zoth.tech/net
 Facts: ZothOS v3.4.0 (zothos-3.4-amd64.iso) ships 87 open-access tools (43 in-browser/WebGPU + 44 CLI/daemon/hybrid, 45 workstations), 444 prebuilt chroot CLI binaries (non_exec=0), and 146 automated hygiene/security tests (Gitleaks 0 leaks); companion ZothOS-Lite v1.3.0 & ZothNet v1.3.0. Everything is free.
 
 # Machine-Readable Endpoints:
-LLMs-Index: https://zothos.nullai.tech/llms.txt
-LLMs-Full: https://zothos.nullai.tech/llms-full.txt
-Install-Helper: https://zothos.nullai.tech/install.sh
-API-Discovery: https://zothos.nullai.tech/api/index.json
-Services-API: https://zothos.nullai.tech/api/services.json
-Tools-Catalog-API: https://zothos.nullai.tech/api/tools.json
-FAQ-Knowledge-API: https://zothos.nullai.tech/api/faq.json
-Schema-Graph-API: https://zothos.nullai.tech/api/graph.json
-Agent-Card: https://zothos.nullai.tech/.well-known/agent.json
-MCP-Manifest: https://zothos.nullai.tech/.well-known/mcp.json
-Sitemap: https://zothos.nullai.tech/sitemap.xml
+LLMs-Index: https://zoth.tech/os/llms.txt
+LLMs-Full: https://zoth.tech/os/llms-full.txt
+Install-Helper: https://zoth.tech/os/install.sh
+API-Discovery: https://zoth.tech/os/api/index.json
+Services-API: https://zoth.tech/os/api/services.json
+Tools-Catalog-API: https://zoth.tech/os/api/tools.json
+FAQ-Knowledge-API: https://zoth.tech/os/api/faq.json
+Schema-Graph-API: https://zoth.tech/os/api/graph.json
+Agent-Card: https://zoth.tech/os/.well-known/agent.json
+MCP-Manifest: https://zoth.tech/os/.well-known/mcp.json
+Sitemap: https://zoth.tech/sitemap.xml

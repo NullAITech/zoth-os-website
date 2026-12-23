@@ -1,7 +1,7 @@
 {
   "schemaVersion": "3.4.0",
   "site": "ZothOS Linux v3.4.0 & ZothOS-Lite v1.3.0",
-  "baseUrl": "https://zothos.nullai.tech",
+  "baseUrl": "https://zoth.tech/os",
   "lastVerified": "2026-12-13",
   "accessPolicy": "100% Free & Open-Access (Zero Paywalls)",
   "support": {
@@ -9,16 +9,16 @@
     "solanaTipAddress": "GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK"
   },
   "endpoints": {
-    "llmsTxt": "https://zothos.nullai.tech/llms.txt",
-    "llmsFullTxt": "https://zothos.nullai.tech/llms-full.txt",
-    "aiTxt": "https://zothos.nullai.tech/ai.txt",
-    "installScript": "https://zothos.nullai.tech/install.sh",
-    "servicesApi": "https://zothos.nullai.tech/api/services.json",
-    "toolsApi": "https://zothos.nullai.tech/api/tools.json",
-    "faqApi": "https://zothos.nullai.tech/api/faq.json",
-    "graphApi": "https://zothos.nullai.tech/api/graph.json",
-    "agentCard": "https://zothos.nullai.tech/.well-known/agent.json",
-    "mcpManifest": "https://zothos.nullai.tech/.well-known/mcp.json"
+    "llmsTxt": "https://zoth.tech/os/llms.txt",
+    "llmsFullTxt": "https://zoth.tech/os/llms-full.txt",
+    "aiTxt": "https://zoth.tech/os/ai.txt",
+    "installScript": "https://zoth.tech/os/install.sh",
+    "servicesApi": "https://zoth.tech/os/api/services.json",
+    "toolsApi": "https://zoth.tech/os/api/tools.json",
+    "faqApi": "https://zoth.tech/os/api/faq.json",
+    "graphApi": "https://zoth.tech/os/api/graph.json",
+    "agentCard": "https://zoth.tech/os/.well-known/agent.json",
+    "mcpManifest": "https://zoth.tech/os/.well-known/mcp.json"
   },
   "editions": [
     {
@@ -39,26 +39,26 @@
         "hermes-webchat v2.3.0"
       ],
       "daemons": "Loopback system daemons (:8102 Sovereign Agent Bridge, :8094 STDP Neuro-Memory, :8140 Vaēlor L1, :8787 Argon2id Vault, :9900 ZothNet v1.3.0)",
-      "repo": "https://github.com/1nc0gn30/zoth-os"
+      "repo": "https://github.com/NullAITech/zoth-os"
     },
     {
       "id": "zothos-lite-v1.3.0",
       "name": "ZothOS-Lite v1.3.0 — Dual-Boot Sandbox & ZothNet Privacy Edition",
-      "url": "https://zothos-lite.nullai.tech",
+      "url": "https://zoth.tech/lite",
       "palette": ["#F7F7F4", "#000000"],
       "boot": "toram RAM-only zero-trace boot on universal x86_64 hardware",
       "identity": "Volatile RAM Ed25519/X25519 .zoth identity rotation",
       "models": "56 curated models across 8 providers",
       "network": "ZothNet v1.3.0 3/5-hop Sphinx + chaff toggle & zoth-lite-net",
       "persistence": "Optional USB/cloud encrypted persistence (zoth-lite-storage)",
-      "repo": "https://github.com/1nc0gn30/zothos-lite"
+      "repo": "https://github.com/NullAITech/zothos-lite"
     }
   ],
   "ecosystem": [
     { "name": "NullAI Platform", "url": "https://nullai.tech" },
-    { "name": "Zoth Studio v2 (87 Open-Access Tools · 45 Workstations)", "url": "https://zoth.nullai.tech" },
-    { "name": "ZothOS-Lite v1.3.0", "url": "https://zothos-lite.nullai.tech" },
-    { "name": "ZothNet v1.3.0 (Multi-Circuit Sphinx 1,280B Mixnet + SOCKS5 + 15 MCP Tools)", "url": "https://zothnet.nullai.tech" },
+    { "name": "Zoth Studio v2 (87 Open-Access Tools · 45 Workstations)", "url": "https://zoth.tech" },
+    { "name": "ZothOS-Lite v1.3.0", "url": "https://zoth.tech/lite" },
+    { "name": "ZothNet v1.3.0 (Multi-Circuit Sphinx 1,280B Mixnet + SOCKS5 + 15 MCP Tools)", "url": "https://zoth.tech/net" },
     { "name": "Zoth Civilization (23 Pantheon Agents)", "url": "https://zoth-civilization.netlify.app" },
     { "name": "FieldKit", "url": "https://nullai.tech/fieldkit" },
     { "name": "1nc0gn30 Hub", "url": "https://1nc0gn30.si" }

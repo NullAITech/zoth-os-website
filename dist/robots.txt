@@ -1,4 +1,4 @@
-# Sovereign SEO, AEO & AI Agent Discovery Policy — https://zothos.nullai.tech
+# Sovereign SEO, AEO & AI Agent Discovery Policy — https://zoth.tech/os
 # Engineered by 1nc0gn30 • NullAI Platform
 
 User-agent: *
@@ -50,15 +50,15 @@ Allow: /
 User-agent: cohere-ai
 Allow: /
 
-Sitemap: https://zothos.nullai.tech/sitemap.xml
+Sitemap: https://zoth.tech/sitemap.xml
 # AI / LLM Manifests & JSON Web APIs:
-# https://zothos.nullai.tech/llms.txt
-# https://zothos.nullai.tech/llms-full.txt
-# https://zothos.nullai.tech/ai.txt
-# https://zothos.nullai.tech/api/index.json
-# https://zothos.nullai.tech/api/services.json
-# https://zothos.nullai.tech/api/tools.json
-# https://zothos.nullai.tech/api/faq.json
-# https://zothos.nullai.tech/api/graph.json
-# https://zothos.nullai.tech/.well-known/agent.json
-# https://zothos.nullai.tech/.well-known/mcp.json
+# https://zoth.tech/os/llms.txt
+# https://zoth.tech/os/llms-full.txt
+# https://zoth.tech/os/ai.txt
+# https://zoth.tech/os/api/index.json
+# https://zoth.tech/os/api/services.json
+# https://zoth.tech/os/api/tools.json
+# https://zoth.tech/os/api/faq.json
+# https://zoth.tech/os/api/graph.json
+# https://zoth.tech/os/.well-known/agent.json
+# https://zoth.tech/os/.well-known/mcp.json

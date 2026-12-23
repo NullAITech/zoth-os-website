@@ -1,7 +1,7 @@
 import React, { createContext, useContext } from 'react';
 import { Box } from '@mui/material';
 
-const GITHUB_ZOTHOS_URL = 'https://github.com/1nc0gn30/zoth-os';
+const GITHUB_ZOTHOS_URL = 'https://github.com/NullAITech/zoth-os';
 
 const ProLicenseContext = createContext({
   isPro: true,

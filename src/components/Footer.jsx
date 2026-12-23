@@ -39,13 +39,13 @@ export default function Footer() {
 
   const ecosystemLinks = [
     { label: 'NullAI Platform (nullai.tech)', href: 'https://nullai.tech' },
-    { label: 'Zoth Studio v2 — 87 Open-Access Tools (zoth.nullai.tech)', href: 'https://zoth.nullai.tech' },
-    { label: 'ZothOS-Lite v1.3.0 Dual-Boot Privacy OS (zothos-lite.nullai.tech)', href: 'https://zothos-lite.nullai.tech' },
+    { label: 'Zoth Studio v2 — 87 Open-Access Tools (zoth.tech)', href: 'https://zoth.tech' },
+    { label: 'ZothOS-Lite v1.3.0 Dual-Boot Privacy OS (zoth.tech/lite)', href: 'https://zoth.tech/lite' },
     { label: 'Zoth Civilization — 23 Pantheon Agents', href: 'https://zoth-civilization.netlify.app' },
-    { label: 'ZothNet v1.3.0 — Sphinx 1,280B Mixnet + SOCKS5 (zothnet.nullai.tech)', href: 'https://zothnet.nullai.tech' },
+    { label: 'ZothNet v1.3.0 — Sphinx 1,280B Mixnet + SOCKS5 (zoth.tech/net)', href: 'https://zoth.tech/net' },
     { label: 'FieldKit — Offline Field Ops (nullai.tech/fieldkit)', href: 'https://nullai.tech/fieldkit' },
     { label: '1nc0gn30 Hub (1nc0gn30.si)', href: 'https://1nc0gn30.si' },
-    { label: 'ZothOS Portal Repo (1nc0gn30/zoth-os-website)', href: 'https://github.com/1nc0gn30/zoth-os-website' },
+    { label: 'ZothOS Portal Repo (1nc0gn30/zoth-os-website)', href: 'https://github.com/NullAITech/zoth-os-website' },
   ];
 
   const trustAndStandards = [
@@ -274,7 +274,7 @@ export default function Footer() {
                 Neal Frazier Tech
               </Link>{' '}
               (
-              <Link href="https://github.com/1nc0gn30/zoth-os-website" target="_blank" rel="noopener noreferrer" sx={{ color: gold, textDecoration: 'none', fontWeight: 800 }}>
+              <Link href="https://github.com/NullAITech/zoth-os-website" target="_blank" rel="noopener noreferrer" sx={{ color: gold, textDecoration: 'none', fontWeight: 800 }}>
                 @1nc0gn30
               </Link>
               ) •{' '}

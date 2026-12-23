@@ -191,7 +191,7 @@ export default function Navbar({ onToggleTheme }) {
             <Button
               size="small"
               variant="outlined"
-              href="https://zothos-lite.nullai.tech"
+              href="https://zoth.tech/lite"
               target="_blank"
               rel="noopener noreferrer"
               endIcon={<LaunchIcon sx={{ fontSize: 13 }} />}
@@ -336,7 +336,7 @@ export default function Navbar({ onToggleTheme }) {
           <Button
             variant="outlined"
             fullWidth
-            href="https://zothos-lite.nullai.tech"
+            href="https://zoth.tech/lite"
             target="_blank"
             rel="noopener noreferrer"
             sx={{ fontFamily: mono, fontWeight: 700, minHeight: 44 }}
@@ -346,7 +346,7 @@ export default function Navbar({ onToggleTheme }) {
           <Button
             variant="outlined"
             fullWidth
-            href="https://zoth.nullai.tech"
+            href="https://zoth.tech"
             target="_blank"
             rel="noopener noreferrer"
             sx={{ fontFamily: mono, fontWeight: 700, minHeight: 44 }}
